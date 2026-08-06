@@ -1,0 +1,1 @@
+# MiniComp_Lexico
